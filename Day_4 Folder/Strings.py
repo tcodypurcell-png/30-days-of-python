@@ -13,3 +13,16 @@ multiline_string = '''I am a teacher and enjoy teaching.
 I didn't find anything as rewarding as empowering people.
 That is why I created 30 days of python.'''
 print(multiline_string)
+
+# Another way of doing a multiline string
+another_multiline_string = """ I am a teacher and enjoy teaching.
+I didn't find anything as rewarding as empowering people.
+That is why I created 30 days of python."""
+print(another_multiline_string)
+
+first_name = 'Cody'
+last_name = 'Purcell'
+space = ' '
+full_name = first_name + space + last_name
+print(full_name)
+
