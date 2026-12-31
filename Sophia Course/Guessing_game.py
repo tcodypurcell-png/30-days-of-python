@@ -26,3 +26,20 @@ while guess != randomNumber:
 
 #Once the guess is equal to the randomNumber, we can print this line.
 print('You guessed correctly after only', numberOfGuesses, 'guesses!')
+
+
+#Here is an algorithm to successfully guess the number within 7 guesses
+#Guess a number between 1 and 100: 50
+#50 is too high.
+#Guess a lower number: 25
+#25 is too high.
+#Guess a lower number: 12
+#12 is too high.
+#Guess a number lower: 6
+#6 is too high.
+#Guess a number lower: 3
+#3 is too low.
+#Guess a higher number: 5
+#5 is too high.
+#Guess a lower number: 4
+#You guessed correctly 7 guesses!
