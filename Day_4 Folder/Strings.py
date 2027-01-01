@@ -80,3 +80,74 @@ pi = 3.14
 area = pi * radius ** 2
 formated_string = 'The area of a circle with a radius {} is {:.2f}.'.format(radius, area) # 2 digits after decimal
 print(formated_string)
+
+
+
+a = 4
+b = 3
+print(f'{a} + {b} = {a + b}')
+print(f'{a} - {b} = {a - b}')
+print(f'{a} * {b} = {a * b}')
+print(f'{a} / {b} = {a / b:.2f}')
+print(f'{a} % {b} = {a % b}')
+print(f'{a} // {b} = {a // b}')
+print(f'{a} ** {b} = {a ** b}')
+
+
+langugae = 'Python'
+a,b,c,d,e,f = language # unpacking sequence characters into variables
+print(a) # P
+print(b) # y
+print(c) # t
+print(d) # h
+print(e) # o
+print(f) # n
+
+Language = 'Python'
+first_letter = language[0]
+print(first_letter)
+second_letter = language[1]
+print(second_letter)
+last_index =len(language) - 1
+last_letter = language[last_index]
+print(last_letter)
+
+language = 'Python'
+last_letter = language[-1]
+print(last_letter) # n
+second_last = language[-2]
+print(second_last) # o
+
+language = 'Python'
+first_three = language[0:3] # starts at zero index and up to 3 but not include 3
+print(first_three) #Pyt
+last_three = language[3:6]
+print(last_three) # hon
+# Another way
+last_three = language[-3:]
+print(last_three)   # hon
+last_three = language[3:]
+print(last_three)   # hon
+
+# We can reverse a sting using this method
+
+greeting = 'Hellow, World!'
+print(greeting[::-1])
+greeting_two = 'Hellow my name is Cody and I am a twenty four year old software engineer!'
+print(greeting_two[::-1])
+
+#Skipping characters while slicing
+language = 'Python'
+pto = language[0:6:2]
+print(pto)
+
+challenge = 'thirty days of python'
+print(challenge.capitalize())
+
+challenge_two = 'we ride at dawn'
+print(challenge_two.capitalize())
+
+challenge_three = 'lamp to our feet'
+print(challenge_three.capitalize())
+
+
